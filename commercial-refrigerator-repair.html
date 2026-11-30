@@ -167,54 +167,9 @@
 </script>
     
     <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/tailwind.css">
     <link rel="stylesheet" href="assets/global.css" />
-    <style type="text/tailwindcss">
-      @theme inline {
-        --color-background: var(--background);
-        --color-foreground: var(--foreground);
-        --color-card: var(--card);
-        --color-card-foreground: var(--card-foreground);
-        --color-popover: var(--popover);
-        --color-popover-foreground: var(--popover-foreground);
-        --color-primary: var(--primary);
-        --color-primary-foreground: var(--primary-foreground);
-        --color-secondary: var(--secondary);
-        --color-secondary-foreground: var(--secondary-foreground);
-        --color-muted: var(--muted);
-        --color-muted-foreground: var(--muted-foreground);
-        --color-accent: var(--accent);
-        --color-accent-foreground: var(--accent-foreground);
-        --color-destructive: var(--destructive);
-        --color-destructive-foreground: var(--destructive-foreground);
-        --color-border: var(--border);
-        --color-input: var(--input);
-        --color-ring: var(--ring);
-        --color-text-muted-foreground: var(--text-muted-foreground);
-        --color-text-subtle: var(--text-subtle);
-        --color-accent-primary: var(--accent-primary);
-        --color-accent-secondary: var(--accent-secondary);
-        --color-accent-glow: var(--accent-glow);
-        --radius-sm: calc(var(--radius) - 4px);
-        --radius-md: calc(var(--radius) - 2px);
-        --radius-lg: var(--radius);
-        --radius-xl: calc(var(--radius) + 4px);
-      }
-
-      .tactical-grid {
-        background-image:
-          linear-gradient(rgba(234, 88, 12, 0.1) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(234, 88, 12, 0.1) 1px, transparent 1px);
-        background-size: 40px 40px;
-      }
-
-      .dark-grid {
-        background-image:
-          linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-          linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-        background-size: 40px 40px;
-      }
-    </style>
+    
   </head>
 
   <body class="w-full overflow-x-hidden">
@@ -222,7 +177,7 @@
   <header class="fixed top-6 left-0 right-0 z-50 px-4 flex justify-center">
     <div class="bg-secondary text-secondary-foreground shadow-2xl flex items-center justify-between w-full max-w-6xl px-5 py-3 border border-zinc-700">
       <a href="index.html" class="flex items-center gap-3 font-black text-xl tracking-tighter uppercase">
-        <img src="assets/images/logo.png" alt="CoolPeak Refrigerator Repair Littleton CO" class="h-10 sm:h-12 w-auto object-contain rounded" />
+        <img width="1024" height="1024" src="assets/images/logo.png" alt="CoolPeak Refrigerator Repair Littleton CO" class="h-10 sm:h-12 w-auto object-contain rounded" />
         <span class="text-base max-w-[260px] leading-tight line-clamp-2">Refrigerator Repair Littleton CO</span>
       </a>
 
@@ -376,7 +331,7 @@
         <!-- Hero Image -->
         <div class="relative">
           <div class="border-4 border-zinc-700 shadow-2xl relative overflow-hidden bg-zinc-900 group">
-            <img 
+            <img width="1200" height="896" 
               src="assets/images/gen/commercial-cooler-repair.jpg" 
               alt="Certified commercial refrigeration technician repairing restaurant reach-in cooler in commercial kitchen" 
               class="w-full h-[400px] sm:h-[480px] object-cover object-center group-hover:scale-105 transition-transform duration-500" 
@@ -692,7 +647,7 @@
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
         <div class="col-span-1 md:col-span-2">
           <a href="index.html" class="flex items-center gap-3 font-black text-xl tracking-tighter uppercase mb-4 text-white">
-            <img src="assets/images/logo.png" alt="CoolPeak Refrigerator Repair Littleton CO" class="h-10 w-auto object-contain rounded" />
+            <img width="1024" height="1024" src="assets/images/logo.png" alt="CoolPeak Refrigerator Repair Littleton CO" class="h-10 w-auto object-contain rounded" />
             <span>Refrigerator Repair Littleton CO</span>
           </a>
           <p class="text-xs text-zinc-400 max-w-sm mb-4 leading-relaxed">
