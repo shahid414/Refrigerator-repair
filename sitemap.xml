@@ -181,4 +181,24 @@
         <changefreq>yearly</changefreq>
         <priority>0.3</priority>
     </url>
+    <url>
+        <loc>https://refrigerator-repairpk.vercel.app/lg-refrigerator-repair</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://refrigerator-repairpk.vercel.app/ge-refrigerator-repair</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://refrigerator-repairpk.vercel.app/whirlpool-refrigerator-repair</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://refrigerator-repairpk.vercel.app/refrigerator-repair-grant-ranch</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
 </urlset>
