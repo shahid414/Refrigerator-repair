@@ -201,4 +201,24 @@
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
+    <url>
+        <loc>https://refrigerator-repairpk.vercel.app/refrigerator-repair-southbridge</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://refrigerator-repairpk.vercel.app/refrigerator-repair-columbine-hills</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://refrigerator-repairpk.vercel.app/refrigerator-repair-columbine-knolls</loc>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://refrigerator-repairpk.vercel.app/why-refrigerator-not-cooling</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
 </urlset>
